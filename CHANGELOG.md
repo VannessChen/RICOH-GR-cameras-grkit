@@ -1,3 +1,12 @@
+## 1.7.4 (2026-12-10)
+
+### Fixes
+
+- Show a recipe that you save, rename, move, or delete on the camera in the phone app at once.
+- Add Light and Darker masks to Framing and Crop.
+- Apply a Crop or ratio change after you release a half-pressed shutter, not while the camera focuses.
+- Keep the phone app connected while the camera reads Film Looks, and load Looks and recipes when GRKit starts slowly.
+
 ## 1.7.3 (2026-12-07)
 
 ### Fixes
